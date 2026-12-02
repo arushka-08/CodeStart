@@ -1,31 +1,55 @@
-# CodeStart 2.0
+# CodeStart
 
-Beginner-friendly programming guides: Home, Python, Java, C++, Assembly. A static HTML/CSS/Vanilla JavaScript project for CSS 2001 Midterm 2.
+CodeStart is a five-page, responsive introduction to Python, Assembly, C++, and Java. It uses semantic HTML, hand-written CSS, and plain JavaScript. There are no framework, plugin, font, or runtime dependencies.
 
 ## Run locally
 
-Open this folder in VS Code and use Live Server, or run `python -m http.server 8000` in this directory and visit `http://localhost:8000`. Python lessons use `fetch()` so opening HTML directly from the file system is not recommended.
+If Python 3 is installed, open a terminal in this folder and start a static HTTP server:
+
+```powershell
+py -m http.server 8000
+```
+
+Then open [http://localhost:8000](http://localhost:8000). If the Python launcher is unavailable, use any static HTTP server that serves this folder. No build step is required.
+
+## Pages and structure
+
+```text
+index.html                 Home, language paths, searchable project ideas
+python.html                Learning roadmap and accessible concept tabs
+assembly.html              Processor inspector, 32-bit value converter
+cpp.html                   C++ use-case slider, syntax comparison, error accordion
+java.html                  OOP concept cards, modal, Java starter-plan form
+style.css                  Shared tokens, layout, navigation, type, buttons
+css/                       Theme and page-level responsive styles
+js/                        Shared behavior and one feature module per page
+images/favicon.svg         CodeStart browser icon
+images/cpp/                Four local SVG illustrations for the C++ slider
+docs/                      Team split, defense notes, commit plan, test worksheet
+```
 
 ## Midterm 2 features
 
-| Owner | Feature 1 | Feature 2 | Pages / files |
-|---|---|---|---|
-| Aruzhan | R1 Burger menu | R2 Theme with localStorage | All pages / js/common.js |
-| Python member (replace with name) | R3 Cards from JSON + search | Sort by name both ways | python.html / js/python.js |
-| Java member (replace with name) | R4 Form validation | Character counter | java.html / js/java.js |
-| C++ member (replace with name) | Accordion | Scroll-to-top | cpp.html / js/cpp.js |
-| Aliakbar Abdurrakhman | Number converter | Gallery | assembly.html / js/assembly.js |
+| Owner | Features | Main files | Page |
+| --- | --- | --- | --- |
+| M1 | R1 Burger menu; R3 cards from data with search and filters | `js/common.js`, `js/data.js`, `js/home.js`, `css/home.css` | All pages; Home |
+| M2 | R2 saved dark/light theme; accessible Python tabs | `js/common.js`, `js/python.js`, `css/theme.css`, `css/python.css` | All pages; Python |
+| M3 | 32-bit EAX base converter; scroll-to-top | `js/assembly.js`, `js/scrolltop.js`, `css/assembly.css`, `css/scrolltop.css` | Assembly |
+| M4 | R4 Java starter-plan validation; live character counter | `js/java.js`, `css/java.css` | Java |
+| M5 | C++ use-case slider; Java OOP modal | `js/cpp.js`, `js/modal.js`, `css/cpp.css`, `css/modal.css` | C++; Java |
 
-The eight Python lessons load from `data/items.json` with async/await, loading and error states (bonus option). Registration is a demonstration only: no data is transmitted or saved. No real account or SQL backend yet.
+The home page creates 12 project cards from `js/data.js` using `createElement`, `textContent`, and `replaceChildren`. The Java form is a local demo: submission is validated in the browser and no information is sent or stored.
 
-## Before submission
+All feature scripts are in the document head with `defer`. A small inline head bootstrap reads the saved theme before the first paint to prevent a theme flash; the interactive theme controls and every other feature remain in external JavaScript files. There are no inline event handlers, `var` declarations, or `innerHTML` writes.
 
-- Confirm lecturer approval for separating Python from Home and removing Ruby (the brief says retain existing pages), and for a five-member team.
-- Apply any Midterm 1 feedback not supplied here.
-- Replace placeholder names. Each member should review, adapt, test and commit their own code in the existing GitHub repository (at least three JavaScript commits each). Do not claim commits that have not been made.
-- Test all pages at 375px and 1280px, and update the existing GitHub Pages deployment.
-- Each member must be able to explain both features line by line.
+## Team and contribution
 
-## Future final project
+The project uses the five role placeholders M1–M5 from the supplied brief. Replace them with the team members' names before presenting. The feature-to-file split, shared-file integration order, and suggested commits are in [`docs/TEAM_PLAN.md`](docs/TEAM_PLAN.md) and [`docs/COMMIT_PLAN.md`](docs/COMMIT_PLAN.md). Each member should make at least three real JavaScript commits in their own name, as requested in the course handout; the plan does not represent commits already made.
 
-Server-side registration and authentication, SQL tables for users, courses, lessons and progress. Use password hashing and server-side validation; never store actual passwords in localStorage. A backend must run separately from GitHub Pages.
+## Course handout alignment
+
+The attached Midterm 2 requirements say to continue the team's Midterm 1 website in the same GitHub repository, fix its feedback, and not create new pages. This workspace contained no Midterm 1 source or feedback, while the direct request asked for a from-scratch five-page CodeStart site. This deliverable follows that direct request. Before submitting for the course, move or adapt the work into the team's existing Midterm 1 repository, apply its feedback, and confirm the five-page scope with the lecturer. The requirements and the requested rebuild have different starting points.
+
+## Accessibility and responsive behavior
+
+The interface includes a skip link, visible keyboard focus, labelled controls, WAI-ARIA tabs, a focus-managed modal, form error messages, reduced-motion support, and narrow-screen navigation. Review at both 375px and 1280px and use the manual checklist in [`docs/TEST_REPORT.md`](docs/TEST_REPORT.md) before submission.

@@ -1,387 +1,81 @@
-<!DOCTYPE html>
-<html lang="en">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width, initial-scale=1" name="viewport"/>
-  <title>
-   Learn programming | CodeStart
-  </title>
-  <link href="style.css" rel="stylesheet"/>
-  <script defer="" src="js/common.js">
-  </script>
- </head>
- <body>
-  <a class="skip" href="#main">
-   Skip to content
-  </a>
-  <header class="header">
-   <div class="shell header-inner">
-    <a class="brand" href="index.html">
-     <span class="brand-icon">
-      &lt;/&gt;
-     </span>
-     Code
-     <span>
-      Start.
-     </span>
-    </a>
-    <nav aria-label="Main navigation" class="nav" id="main-nav">
-     <a aria-current="page" href="index.html">
-      Home
-     </a>
-     <a href="python.html">
-      Python
-     </a>
-     <a href="java.html">
-      Java
-     </a>
-     <a href="cpp.html">
-      C++
-     </a>
-     <a href="assembly.html">
-      Assembly
-     </a>
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0f19">
+  <meta name="description" content="Find your first programming language and build something real with CodeStart.">
+  <title>CodeStart — Find your first language</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <script>try { const savedTheme = localStorage.getItem("codestart_theme"); if (savedTheme === "light" || savedTheme === "dark") document.documentElement.dataset.theme = savedTheme; } catch (error) { document.documentElement.dataset.theme = "dark"; }</script>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/home.css">
+  <script src="js/common.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/home.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="brand" href="index.html" aria-label="CodeStart home"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span><span>code<span class="brand-accent">start</span><small>LEARN TO BUILD</small></span></a>
+    <button class="burger" id="burger" type="button" aria-label="Open navigation" aria-controls="primary-nav" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+      <a class="nav-link is-current" href="index.html" aria-current="page">Explore</a>
+      <a class="nav-link" href="python.html">Python</a>
+      <a class="nav-link" href="assembly.html">Assembly</a>
+      <a class="nav-link" href="cpp.html">C++</a>
+      <a class="nav-link" href="java.html">Java</a>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme" title="Switch theme"><span class="theme-icon" aria-hidden="true">☼</span></button>
     </nav>
-    <div class="header-actions">
-     <button aria-label="Switch theme" aria-pressed="false" class="icon-button" id="theme-toggle" type="button">
-      ☀
-     </button>
-     <a class="button small join" href="java.html#join">
-      Join course
-      <span aria-hidden="true">
-       ↗
-      </span>
-     </a>
-     <button aria-controls="main-nav" aria-expanded="false" aria-label="Open navigation" class="icon-button burger" id="burger" type="button">
-      ☰
-     </button>
-    </div>
-   </div>
   </header>
   <main id="main">
-   <section class="hero">
-    <div class="shell hero-grid">
-     <div>
-      <p class="eyebrow">
-       <span class="status-dot">
-       </span>
-       YOUR FIRST LINE OF CODE
-      </p>
-      <h1>
-       Learn to code.
-       <br/>
-       <span class="accent-text">
-        Build what’s next.
-       </span>
-      </h1>
-      <p class="lede">
-       From your first variable to understanding the CPU. Explore four programming languages with clear examples and hands-on learning tools.
-      </p>
-      <div class="button-row">
-       <a class="button" href="#languages">
-        Explore languages ↗
-       </a>
-       <a class="button secondary" href="python.html">
-        Start with Python
-       </a>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> YOUR FIRST LINE OF CODE STARTS HERE</p>
+        <h1 id="hero-title">Build your next<br><span class="gradient-text">big idea.</span></h1>
+        <p class="hero-lede">Four languages. Infinite directions. Find the one that feels like you, then make something real.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#languages">Explore languages <span aria-hidden="true">↗</span></a><a class="text-link" href="#projects">Browse starter projects <span aria-hidden="true">↓</span></a></div>
+        <div class="hero-trust"><div class="avatar-stack" aria-hidden="true"><span>A</span><span>M</span><span>J</span><span>+</span></div><p><strong>Start small. Ship something.</strong><br>Made for your first week in code.</p></div>
       </div>
-      <div class="hero-meta">
-       <span>
-        04
-        <small>
-         languages
-        </small>
-       </span>
-       <span>
-        08
-        <small>
-         Python lessons
-        </small>
-       </span>
-       <span>
-        01
-        <small>
-         place to begin
-        </small>
-       </span>
+      <div class="hero-art" aria-label="A colorful orbit of four programming languages" role="img">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+        <div class="orbit-center"><span class="orbit-bracket">{ }</span><span>make it<br><b>happen</b></span></div>
+        <span class="orbit-chip chip-python"><i>Py</i> Python</span><span class="orbit-chip chip-cpp"><i>C+</i> C++</span>
+        <span class="orbit-chip chip-java"><i>J</i> Java</span><span class="orbit-chip chip-asm"><i>01</i> Assembly</span>
+        <span class="spark spark-a">✳</span><span class="spark spark-b">✦</span><span class="spark spark-c">✳</span>
+        <div class="art-caption"><span class="caption-line"></span><span>01 / 04</span><span>CHOOSE YOUR PATH</span></div>
       </div>
-     </div>
-     <div class="hero-visual">
-      <div class="terminal">
-       <div class="terminal-bar">
-        <span class="dots">
-         <i>
-         </i>
-         <i>
-         </i>
-         <i>
-         </i>
-        </span>
-        <span>
-         hello.py
-        </span>
-        <span>
-         PYTHON
-        </span>
-       </div>
-       <pre><code><span class="line-no">01</span> <span class="comment"># Every developer starts somewhere.</span>
-<span class="line-no">02</span> name = <span class="string">"future developer"</span>
-<span class="line-no">03</span> <span class="keyword">print</span>(<span class="string">f"Hello, {name}!"</span>)</code></pre>
-       <div class="terminal-output">
-        <span class="muted">
-         OUTPUT
-        </span>
-        <p>
-         › Hello, future developer!
-        </p>
-       </div>
+      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-mark" aria-hidden="true">↓</span><span class="hero-coordinate">43°14' N&nbsp; / &nbsp;76°57' E</span></div>
+    </section>
+    <section class="language-section section wrap" id="languages" aria-labelledby="language-title">
+      <div class="section-heading"><div><p class="eyebrow">THE PLAYGROUND</p><h2 id="language-title">Choose your <span class="gradient-text">starting point.</span></h2></div><p>Every great developer started somewhere. Pick a direction and take your first step.</p></div>
+      <div class="language-grid">
+        <a class="language-card language-python" href="python.html"><span class="card-index">01 / EASY TO START</span><span class="language-symbol">Py</span><span class="language-card-copy"><b>Python</b><small>Ideas into action, fast.</small></span><span class="card-arrow" aria-hidden="true">↗</span><span class="language-glyph" aria-hidden="true">{ }</span></a>
+        <a class="language-card language-assembly" href="assembly.html"><span class="card-index">02 / UNDER THE HOOD</span><span class="language-symbol">01</span><span class="language-card-copy"><b>Assembly</b><small>Meet the machine beneath.</small></span><span class="card-arrow" aria-hidden="true">↗</span><span class="language-glyph" aria-hidden="true">0x</span></a>
+        <a class="language-card language-cpp" href="cpp.html"><span class="card-index">03 / BUILT TO PERFORM</span><span class="language-symbol">C+</span><span class="language-card-copy"><b>C++</b><small>Power for ambitious builds.</small></span><span class="card-arrow" aria-hidden="true">↗</span><span class="language-glyph" aria-hidden="true">::</span></a>
+        <a class="language-card language-java" href="java.html"><span class="card-index">04 / BUILT TO SCALE</span><span class="language-symbol">J</span><span class="language-card-copy"><b>Java</b><small>Structure that grows with you.</small></span><span class="card-arrow" aria-hidden="true">↗</span><span class="language-glyph" aria-hidden="true">()</span></a>
       </div>
-      <div class="visual-caption">
-       <span class="status-dot">
-       </span>
-       Example output · No compiler required
+      <div class="stats-strip"><div><strong>4</strong><span>languages to explore</span></div><div><strong>12</strong><span>starter projects</span></div><div><strong>0</strong><span>experience required</span></div><p>One small step today<br><b>is a big one tomorrow.</b></p></div>
+    </section>
+    <section class="projects-section section wrap" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading projects-heading"><div><p class="eyebrow">SMALL BUILDS. BIG MOMENTUM.</p><h2 id="projects-title">Beginner project <span class="gradient-text">ideas.</span></h2></div><p>Pick a project, learn as you go, and leave with something you made yourself.</p></div>
+      <div class="project-tools">
+        <div class="filter-list" role="group" aria-label="Filter projects by language">
+          <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All projects <span>12</span></button>
+          <button class="filter-button" type="button" data-filter="Python" aria-pressed="false">Python</button>
+          <button class="filter-button" type="button" data-filter="Assembly" aria-pressed="false">Assembly</button>
+          <button class="filter-button" type="button" data-filter="C++" aria-pressed="false">C++</button>
+          <button class="filter-button" type="button" data-filter="Java" aria-pressed="false">Java</button>
+        </div>
+        <label class="search-field"><span class="sr-only">Search project ideas</span><span aria-hidden="true">⌕</span><input id="project-search" type="search" placeholder="Search projects..." autocomplete="off"></label>
       </div>
-     </div>
-    </div>
-   </section>
-   <section class="section" id="languages">
-    <div class="shell">
-     <div class="section-heading">
-      <div>
-       <p class="eyebrow">
-        01 / THE CATALOG
-       </p>
-       <h2>
-        Find your language.
-       </h2>
-      </div>
-      <p>
-       Four paths, one goal: understand how code works.
-      </p>
-     </div>
-     <div class="language-grid">
-      <a class="language-card card" href="python.html">
-       <div class="card-top">
-        <span class="lang-mark py">
-         PY
-        </span>
-        <span class="muted mono">
-         01 / 04
-        </span>
-       </div>
-       <h3>
-        Python
-       </h3>
-       <p>
-        Start with readable, powerful code.
-       </p>
-       <span class="card-link">
-        Explore guide
-        <span>
-         ↗
-        </span>
-       </span>
-      </a>
-      <a class="language-card card" href="java.html">
-       <div class="card-top">
-        <span class="lang-mark java">
-         JV
-        </span>
-        <span class="muted mono">
-         02 / 04
-        </span>
-       </div>
-       <h3>
-        Java
-       </h3>
-       <p>
-        Build with classes and strong types.
-       </p>
-       <span class="card-link">
-        Explore guide
-        <span>
-         ↗
-        </span>
-       </span>
-      </a>
-      <a class="language-card card" href="cpp.html">
-       <div class="card-top">
-        <span class="lang-mark cpp">
-         C++
-        </span>
-        <span class="muted mono">
-         03 / 04
-        </span>
-       </div>
-       <h3>
-        C++
-       </h3>
-       <p>
-        Understand performance and memory.
-       </p>
-       <span class="card-link">
-        Explore guide
-        <span>
-         ↗
-        </span>
-       </span>
-      </a>
-      <a class="language-card card" href="assembly.html">
-       <div class="card-top">
-        <span class="lang-mark asm">
-         ASM
-        </span>
-        <span class="muted mono">
-         04 / 04
-        </span>
-       </div>
-       <h3>
-        Assembly
-       </h3>
-       <p>
-        Discover what happens inside the CPU.
-       </p>
-       <span class="card-link">
-        Explore guide
-        <span>
-         ↗
-        </span>
-       </span>
-      </a>
-     </div>
-    </div>
-   </section>
-   <section class="section alt">
-    <div class="shell">
-     <div class="section-heading">
-      <div>
-       <p class="eyebrow">
-        02 / THE LEARNING METHOD
-       </p>
-       <h2>
-        Small steps. Real skills.
-       </h2>
-      </div>
-      <p>
-       A practical path for curious beginners.
-      </p>
-     </div>
-     <div class="metric-grid steps">
-      <article class="card">
-       <p class="eyebrow">
-        01 / EXPLORE
-       </p>
-       <h3>
-        Choose a language
-       </h3>
-       <p>
-        Find the right starting point for your goals.
-       </p>
-      </article>
-      <article class="card">
-       <p class="eyebrow">
-        02 / LEARN
-       </p>
-       <h3>
-        Read real code
-       </h3>
-       <p>
-        Build understanding with short examples and clear explanations.
-       </p>
-      </article>
-      <article class="card">
-       <p class="eyebrow">
-        03 / PRACTICE
-       </p>
-       <h3>
-        Try the learning labs
-       </h3>
-       <p>
-        Explore number systems, common mistakes and searchable lessons.
-       </p>
-      </article>
-     </div>
-    </div>
-   </section>
-   <section class="section alt">
-    <div class="shell">
-     <div class="cta">
-      <div>
-       <p class="eyebrow">
-        READY TO BEGIN?
-       </p>
-       <h2>
-        Your next skill starts here.
-       </h2>
-       <p>
-        Try our course registration demo. No account or personal data is stored.
-       </p>
-      </div>
-      <a class="button" href="java.html#join">
-       Join a course ↗
-      </a>
-     </div>
-    </div>
-   </section>
+      <p class="results-count" id="results-count" aria-live="polite">Showing 12 of 12 projects</p>
+      <div class="project-grid" id="project-grid" aria-label="Beginner project ideas"></div>
+      <p class="empty-state" id="empty-state" hidden>No projects found. Try another search or language.</p>
+    </section>
+    <section class="cta-band wrap"><div class="cta-orb" aria-hidden="true">✳</div><div><p class="eyebrow">YOUR FUTURE SELF SAYS THANKS</p><h2>Curiosity is a <span class="gradient-text">great first step.</span></h2><p>Choose a language. Start with one tiny project. See where it takes you.</p></div><a class="button button-light" href="python.html">Start learning <span aria-hidden="true">↗</span></a></section>
   </main>
-  <footer>
-   <div class="shell footer-grid">
-    <div>
-     <a class="brand" href="index.html">
-      <span class="brand-icon">
-       &lt;/&gt;
-      </span>
-      Code
-      <span>
-       Start.
-      </span>
-     </a>
-     <p>
-      Small steps. Real skills. Your first chapter in programming.
-     </p>
-    </div>
-    <div>
-     <h2>
-      Explore
-     </h2>
-     <nav aria-label="Footer navigation" class="footer-nav">
-      <a href="index.html">
-       Home
-      </a>
-      <a href="python.html">
-       Python
-      </a>
-      <a href="java.html">
-       Java
-      </a>
-      <a href="cpp.html">
-       C++
-      </a>
-      <a href="assembly.html">
-       Assembly
-      </a>
-     </nav>
-    </div>
-    <div>
-     <h2>
-      About the project
-     </h2>
-     <p>
-      Fundamentals of Web Technologies
-      <br/>
-      Midterm 2 · Student learning platform
-     </p>
-     <a href="java.html#join">
-      Try the course registration demo ↗
-     </a>
-    </div>
-   </div>
-   <div class="shell footer-bottom">
-    © 2026 CodeStart
-    <span>
-     Built for curious minds.
-    </span>
-   </div>
-  </footer>
- </body>
+  <footer class="site-footer wrap"><a class="brand brand-small" href="index.html"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span><span>code<span class="brand-accent">start</span><small>LEARN TO BUILD</small></span></a><p>Made for curious minds. © 2026 CodeStart</p><div class="footer-links"><a href="python.html">Learning paths</a><a href="#projects">Project ideas</a></div></footer>
+</body>
 </html>

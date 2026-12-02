@@ -1,0 +1,12 @@
+# Local operating-system metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor and diagnostic files
+.vscode/
+*.log
+
+# Temporary outputs
+*.tmp
+*.bak

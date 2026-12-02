@@ -1,324 +1,63 @@
-<!DOCTYPE html>
-<html lang="en">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width, initial-scale=1" name="viewport"/>
-  <title>
-   Java | CodeStart
-  </title>
-  <link href="style.css" rel="stylesheet"/>
-  <script defer="" src="js/common.js">
-  </script>
-  <script defer="" src="js/java.js">
-  </script>
- </head>
- <body>
-  <a class="skip" href="#main">
-   Skip to content
-  </a>
-  <header class="header">
-   <div class="shell header-inner">
-    <a class="brand" href="index.html">
-     <span class="brand-icon">
-      &lt;/&gt;
-     </span>
-     Code
-     <span>
-      Start.
-     </span>
-    </a>
-    <nav aria-label="Main navigation" class="nav" id="main-nav">
-     <a href="index.html">
-      Home
-     </a>
-     <a href="python.html">
-      Python
-     </a>
-     <a aria-current="page" href="java.html">
-      Java
-     </a>
-     <a href="cpp.html">
-      C++
-     </a>
-     <a href="assembly.html">
-      Assembly
-     </a>
-    </nav>
-    <div class="header-actions">
-     <button aria-label="Switch theme" aria-pressed="false" class="icon-button" id="theme-toggle" type="button">
-      ☀
-     </button>
-     <a class="button small join" href="java.html#join">
-      Join course
-      <span aria-hidden="true">
-       ↗
-      </span>
-     </a>
-     <button aria-controls="main-nav" aria-expanded="false" aria-label="Open navigation" class="icon-button burger" id="burger" type="button">
-      ☰
-     </button>
-    </div>
-   </div>
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0f19">
+  <meta name="description" content="Learn the four pillars of Java object-oriented programming and request a starter plan.">
+  <title>Java — CodeStart</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <script>try { const savedTheme = localStorage.getItem("codestart_theme"); if (savedTheme === "light" || savedTheme === "dark") document.documentElement.dataset.theme = savedTheme; } catch (error) { document.documentElement.dataset.theme = "dark"; }</script>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/java.css">
+  <link rel="stylesheet" href="css/modal.css">
+  <script src="js/common.js" defer></script>
+  <script src="js/modal.js" defer></script>
+  <script src="js/java.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="brand" href="index.html" aria-label="CodeStart home"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span><span>code<span class="brand-accent">start</span><small>LEARN TO BUILD</small></span></a>
+    <button class="burger" id="burger" type="button" aria-label="Open navigation" aria-controls="primary-nav" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation"><a class="nav-link" href="index.html">Explore</a><a class="nav-link" href="python.html">Python</a><a class="nav-link" href="assembly.html">Assembly</a><a class="nav-link" href="cpp.html">C++</a><a class="nav-link is-current" href="java.html" aria-current="page">Java</a><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme" title="Switch theme"><span class="theme-icon" aria-hidden="true">☼</span></button></nav>
   </header>
-  <main id="main">
-   <section class="course-hero">
-    <div class="shell">
-     <a class="breadcrumb" href="index.html">
-      Home
-     </a>
-     <span class="muted">
-      / Java
-     </span>
-     <p class="eyebrow">
-      02 / LANGUAGE GUIDE
-     </p>
-     <h1>
-      Java at a glance.
-     </h1>
-     <p class="lede">
-      Learn the building blocks of a versatile, class-based language.
-     </p>
-    </div>
-   </section>
-   <section class="section">
-    <div class="shell">
-     <div class="metric-grid">
-      <div class="card">
-       <h2 class="metric">
-        1995
-       </h2>
-       <p>
-        First released by Sun Microsystems
-       </p>
+  <main id="main" class="page-shell">
+    <section class="page-hero wrap java-hero">
+      <div class="page-hero-copy"><p class="eyebrow"><span class="eyebrow-chip">04</span> OBJECT-ORIENTED THINKING</p><h1>Build with<br><span class="gradient-text">good structure.</span></h1><p class="page-lede">Java helps you model a problem, keep its details organized, and grow an idea into a system that is easier to work on with other people.</p><div class="hero-actions"><a class="button button-primary" href="#oop">Explore OOP concepts <span aria-hidden="true">↓</span></a><a class="text-link" href="#starter-form">Get a starter plan <span aria-hidden="true">↗</span></a></div><div class="micro-meta"><span><i class="meta-dot"></i> THINK IN OBJECTS</span><span>BUILT FOR SCALE</span></div></div>
+      <div class="java-hero-art" aria-hidden="true"><div class="java-ring ring-a"></div><div class="java-ring ring-b"></div><div class="java-ring ring-c"></div><span class="java-core">J</span><span class="java-node node-one">CLASS</span><span class="java-node node-two">OBJECT</span><span class="java-node node-three">METHOD</span><span class="java-node node-four">STATE</span><span class="java-star star-one">✳</span><span class="java-star star-two">✦</span><span class="java-hero-caption">STRUCTURE / RELATION / BEHAVIOR</span></div>
+    </section>
+    <section class="section wrap oop-section" id="oop">
+      <div class="section-heading"><div><p class="eyebrow">FOUR PILLARS / ONE MINDSET</p><h2>Good structure gives <span class="gradient-text">ideas room to grow.</span></h2></div><p>Open a concept for a short explanation and example.</p></div>
+      <div class="oop-grid">
+        <article class="oop-card oop-encapsulation"><span class="oop-index">01 / PROTECT THE DETAILS</span><div class="oop-icon">▣</div><h3>Encapsulation</h3><p>Keep an object's state and the methods that use it together.</p><button class="text-link oop-open" type="button" data-concept="encapsulation">See how it works <span>↗</span></button><span class="oop-decoration" aria-hidden="true">private</span></article>
+        <article class="oop-card oop-inheritance"><span class="oop-index">02 / BUILD ON WHAT EXISTS</span><div class="oop-icon">⇧</div><h3>Inheritance</h3><p>Make a specialized class from a more general parent class.</p><button class="text-link oop-open" type="button" data-concept="inheritance">See how it works <span>↗</span></button><span class="oop-decoration" aria-hidden="true">extends</span></article>
+        <article class="oop-card oop-polymorphism"><span class="oop-index">03 / ONE CALL, MANY FORMS</span><div class="oop-icon">⌘</div><h3>Polymorphism</h3><p>Let different object types respond to the same method in their own way.</p><button class="text-link oop-open" type="button" data-concept="polymorphism">See how it works <span>↗</span></button><span class="oop-decoration" aria-hidden="true">@Override</span></article>
+        <article class="oop-card oop-abstraction"><span class="oop-index">04 / SHOW WHAT MATTERS</span><div class="oop-icon">◌</div><h3>Abstraction</h3><p>Expose a simple interface while keeping complex details behind it.</p><button class="text-link oop-open" type="button" data-concept="abstraction">See how it works <span>↗</span></button><span class="oop-decoration" aria-hidden="true">interface</span></article>
       </div>
-      <div class="card">
-       <h2 class="metric">
-        JVM
-       </h2>
-       <p>
-        Runs on Windows, macOS and Linux
-       </p>
+    </section>
+    <section class="section wrap code-lab-section">
+      <div class="section-heading"><div><p class="eyebrow">A TINY CODE LAB</p><h2>Objects make <span class="gradient-text">ideas tangible.</span></h2></div><p>Cycle through a few examples of one familiar object.</p></div>
+      <div class="java-code-lab"><div class="code-lab-copy"><span class="panel-label">JAVA / OBJECT MODEL</span><h3>What can a lamp do?</h3><p>One class can describe a reusable kind of thing. Each object then holds its own state.</p><button class="button button-secondary" id="next-example" type="button">Try another example <span aria-hidden="true">↻</span></button></div><div class="code-lab-window"><div class="window-top"><div class="window-dots"><i></i><i></i><i></i></div><span id="example-filename">Lamp.java</span><span class="window-status">JAVA</span></div><pre><code id="java-example-code"><span class="code-blue">class</span> <span class="code-yellow">Lamp</span> {<br>  <span class="code-blue">private boolean</span> isOn = <span class="code-orange">false</span>;<br><br>  <span class="code-blue">void</span> <span class="code-yellow">toggle</span>() {<br>    isOn = !isOn;<br>  }<br>}</code></pre><div class="code-lab-output"><span>OBJECT STATE</span><code id="java-example-output">Lamp → isOn: false</code></div></div></div>
+    </section>
+    <section class="section wrap starter-section" id="starter-form">
+      <div class="starter-intro"><p class="eyebrow">YOUR NEXT STEP, MADE SIMPLE</p><h2>Get your <span class="gradient-text">Java starter plan.</span></h2><p>Tell us where you are and what you want to make. Your plan is prepared in this browser; nothing is sent anywhere.</p><div class="starter-note"><span>✳</span><p><b>Made for your pace.</b><br>A beginner route you can follow one small step at a time.</p></div><div class="form-progress"><span><b>01</b> ABOUT YOU</span><i></i><span><b>02</b> YOUR GOAL</span><i></i><span><b>03</b> START BUILDING</span></div></div>
+      <div class="starter-form-card">
+        <div class="form-card-header"><span>JAVA / STARTER PLAN</span><span class="form-required">* REQUIRED</span></div><div class="form-card-title"><h3>Start with the basics.</h3><p>Fields marked with * are required.</p></div>
+        <form id="java-form" novalidate>
+          <div class="form-row"><div class="form-field"><label for="full-name">Full name <span>*</span></label><input id="full-name" name="fullName" type="text" autocomplete="name" placeholder="e.g. Alex Morgan" required aria-describedby="name-error"><small class="field-error" id="name-error"></small></div><div class="form-field"><label for="email">Email <span>*</span></label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required aria-describedby="email-error"><small class="field-error" id="email-error"></small></div></div>
+          <div class="form-row"><div class="form-field"><label for="phone">Phone <span class="optional-label">OPTIONAL</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 777 123 45 67" pattern="\+7 7\d{2} \d{3} \d{2} \d{2}" aria-describedby="phone-hint phone-error"><small class="field-hint" id="phone-hint">Format: +7 7XX XXX XX XX</small><small class="field-error" id="phone-error"></small></div><div class="form-field"><label for="age">Age <span>*</span></label><input id="age" name="age" type="number" inputmode="numeric" min="16" max="120" placeholder="16 or above" required aria-describedby="age-error"><small class="field-error" id="age-error"></small></div></div>
+          <fieldset class="form-fieldset" id="experience-group" aria-describedby="experience-error"><legend>Experience level <span>*</span></legend><div class="radio-row"><label class="radio-option"><input type="radio" name="experience" value="new"><span>Brand new</span></label><label class="radio-option"><input type="radio" name="experience" value="some"><span>I've tried a little</span></label><label class="radio-option"><input type="radio" name="experience" value="returning"><span>Coming back</span></label></div><small class="field-error" id="experience-error"></small></fieldset>
+          <div class="form-field"><label for="goal">What would you like to build? <span>*</span></label><select id="goal" name="goal" required aria-describedby="goal-error"><option value="">Choose your direction</option><option value="game">A small game</option><option value="mobile">A mobile app</option><option value="web">A website or service</option><option value="tools">A useful everyday tool</option></select><small class="field-error" id="goal-error"></small></div>
+          <div class="form-field message-field"><label for="message">Anything else you'd like us to know? <span class="optional-label">OPTIONAL</span></label><textarea id="message" name="message" rows="3" maxlength="300" placeholder="What are you curious about? (optional)" aria-describedby="message-counter"></textarea><div class="character-meter"><span>YOUR NOTE</span><span id="message-counter" aria-live="polite">0 / 300</span></div></div>
+          <label class="terms-option" for="terms"><input id="terms" name="terms" type="checkbox" required aria-describedby="terms-error"><span>I agree to use this information only to prepare my starter plan. <span>*</span></span></label><small class="field-error terms-error" id="terms-error"></small>
+          <button class="button button-primary form-submit" type="submit">Prepare my starter plan <span aria-hidden="true">↗</span></button><p class="form-success" id="form-success" role="status" aria-live="polite" tabindex="-1"></p><p class="form-privacy"><span aria-hidden="true">⌑</span> Your details stay on this page. This demo doesn't send or save your information.</p>
+        </form>
       </div>
-      <div class="card">
-       <h2 class="metric">
-        OOP
-       </h2>
-       <p>
-        Organizes code in classes
-       </p>
-      </div>
-      <div class="card">
-       <h2 class="metric">
-        Typed
-       </h2>
-       <p>
-        Checks types before running
-       </p>
-      </div>
-     </div>
-    </div>
-   </section>
-   <section class="section alt">
-    <div class="shell">
-     <div class="split">
-      <div>
-       <p class="eyebrow">
-        FIRST PROGRAM
-       </p>
-       <h2>
-        Read it line by line.
-       </h2>
-       <p>
-        Every Java program lives in a class. The
-        <code>
-         main
-        </code>
-        method is where it starts, and
-        <code>
-         System.out.println
-        </code>
-        prints a line of text.
-       </p>
-      </div>
-      <div class="terminal">
-       <div class="terminal-bar">
-        <span class="dots">
-         <i>
-         </i>
-         <i>
-         </i>
-         <i>
-         </i>
-        </span>
-        <span>
-         Hello.java
-        </span>
-        <span>
-         CODE
-        </span>
-       </div>
-       <pre><code>public class Hello {
-    public static void main(String[] args) {
-        System.out.println("Hello, Java!");
-    }
-}</code></pre>
-      </div>
-     </div>
-    </div>
-   </section>
-   <section class="section" id="join">
-    <div class="shell">
-     <div class="split registration">
-      <div>
-       <p class="eyebrow">
-        LEARNING LAB / REGISTRATION
-       </p>
-       <h2>
-        Make your next move.
-       </h2>
-       <p class="lede">
-        Try the registration experience for CodeStart. Choose a language and tell us about your learning goals.
-       </p>
-       <div class="note">
-        <strong>
-         Midterm 2 demo
-        </strong>
-        <p>
-         No account is created, and nothing is sent or stored. Use example information only. Real sign-in and SQL integration are planned for the final project.
-        </p>
-       </div>
-      </div>
-      <form class="card form" id="join-form" novalidate="">
-       <h3>
-        Course registration
-       </h3>
-       <div>
-        <label for="student-name">
-         Full name *
-        </label>
-        <input aria-describedby="name-error" id="student-name" name="name" placeholder="Alex Example" required=""/>
-        <p class="error" id="name-error">
-        </p>
-       </div>
-       <div>
-        <label for="email">
-         Email *
-        </label>
-        <input aria-describedby="email-error" id="email" name="email" placeholder="alex@example.com" required="" type="email"/>
-        <p class="error" id="email-error">
-        </p>
-       </div>
-       <div>
-        <label for="course">
-         Language *
-        </label>
-        <select aria-describedby="course-error" id="course" name="course" required="">
-         <option value="">
-          Choose a language
-         </option>
-         <option>
-          Python
-         </option>
-         <option>
-          Java
-         </option>
-         <option>
-          C++
-         </option>
-         <option>
-          Assembly
-         </option>
-        </select>
-        <p class="error" id="course-error">
-        </p>
-       </div>
-       <div>
-        <label for="study-hours">
-         Study hours per week (1–40) *
-        </label>
-        <input aria-describedby="hours-error" id="study-hours" max="40" min="1" name="hours" required="" step="1" type="number"/>
-        <p class="error" id="hours-error">
-        </p>
-       </div>
-       <div>
-        <label for="motivation">
-         Your learning goals (optional)
-        </label>
-        <textarea aria-describedby="counter motivation-error" id="motivation" name="motivation" placeholder="I want to learn…" rows="4"></textarea>
-        <p aria-live="polite" class="counter" id="counter">
-         0 / 300
-        </p>
-        <p class="error" id="motivation-error">
-        </p>
-       </div>
-       <button class="button" type="submit">
-        Try registration ↗
-       </button>
-       <p class="success" id="form-success" role="status">
-       </p>
-      </form>
-     </div>
-    </div>
-   </section>
+    </section>
+    <div class="concept-modal" id="oop-modal" hidden aria-hidden="true"><div class="modal-backdrop" data-modal-backdrop></div><section class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-description" tabindex="-1"><div class="modal-topline"><span>JAVA / OOP CONCEPT</span><button class="modal-close" type="button" data-modal-close aria-label="Close details">×</button></div><p class="modal-index" id="modal-index">CONCEPT 01</p><h2 id="modal-title">Encapsulation</h2><p class="modal-description" id="modal-description"></p><pre class="modal-code"><code id="modal-code"></code></pre><div class="modal-foot"><span>ONE IDEA, ONE BUILDING BLOCK</span><span>CODESTART / JAVA</span></div></section></div>
   </main>
-  <footer>
-   <div class="shell footer-grid">
-    <div>
-     <a class="brand" href="index.html">
-      <span class="brand-icon">
-       &lt;/&gt;
-      </span>
-      Code
-      <span>
-       Start.
-      </span>
-     </a>
-     <p>
-      Small steps. Real skills. Your first chapter in programming.
-     </p>
-    </div>
-    <div>
-     <h2>
-      Explore
-     </h2>
-     <nav aria-label="Footer navigation" class="footer-nav">
-      <a href="index.html">
-       Home
-      </a>
-      <a href="python.html">
-       Python
-      </a>
-      <a href="java.html">
-       Java
-      </a>
-      <a href="cpp.html">
-       C++
-      </a>
-      <a href="assembly.html">
-       Assembly
-      </a>
-     </nav>
-    </div>
-    <div>
-     <h2>
-      About the project
-     </h2>
-     <p>
-      Fundamentals of Web Technologies
-      <br/>
-      Midterm 2 · Student learning platform
-     </p>
-     <a href="java.html#join">
-      Try the course registration demo ↗
-     </a>
-    </div>
-   </div>
-   <div class="shell footer-bottom">
-    © 2026 CodeStart
-    <span>
-     Built for curious minds.
-    </span>
-   </div>
-  </footer>
- </body>
+  <footer class="site-footer wrap"><a class="brand brand-small" href="index.html"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span><span>code<span class="brand-accent">start</span><small>LEARN TO BUILD</small></span></a><p>Made for curious minds. © 2026 CodeStart</p><div class="footer-links"><a href="index.html">Explore</a><a href="python.html">Back to Python</a></div></footer>
+</body>
 </html>
