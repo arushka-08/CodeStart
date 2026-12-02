@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-labelledby="title desc">
+  <title id="title">Robotics illustration</title><desc id="desc">A small friendly robot follows sensor lines through a control field.</desc>
+  <defs>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7886f4"/><stop offset=".56" stop-color="#8755bf"/><stop offset="1" stop-color="#d66db2"/></linearGradient>
+    <linearGradient id="face" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#202e50"/><stop offset="1" stop-color="#17223a"/></linearGradient>
+    <filter id="shadow"><feGaussianBlur stdDeviation="12"/></filter>
+  </defs>
+  <ellipse cx="320" cy="358" rx="170" ry="25" fill="#8a5de0" opacity=".21" filter="url(#shadow)"/>
+  <path d="M93 330h454M143 353h350M204 377h231M183 325l38 52m81-52v52m82-52-40 52" fill="none" stroke="#6bcedb" stroke-opacity=".25"/>
+  <path d="M128 178c-33-37-29-78 2-94 31-16 57 5 57 34m267 63c34-37 31-78 0-94-31-16-56 5-56 34" fill="none" stroke="#7ee9e7" stroke-opacity=".5" stroke-width="2" stroke-dasharray="4 7"/>
+  <circle cx="130" cy="82" r="6" fill="#74e7e4"/><circle cx="456" cy="82" r="6" fill="#c79bff"/>
+  <g transform="translate(319 223)">
+    <path d="M-66-113v-26m132 26v-26M-66-139h132" fill="none" stroke="#c7a6ff" stroke-linecap="round" stroke-width="8"/>
+    <circle cx="0" cy="-143" r="8" fill="#f7b3d9"/>
+    <rect x="-105" y="-117" width="210" height="168" rx="46" fill="url(#shell)" stroke="#d8b1ff" stroke-width="2"/>
+    <rect x="-78" y="-87" width="156" height="104" rx="28" fill="url(#face)" stroke="#a2e7ed" stroke-opacity=".65" stroke-width="2"/>
+    <ellipse cx="-33" cy="-39" rx="12" ry="16" fill="#71e5ec"/><ellipse cx="34" cy="-39" rx="12" ry="16" fill="#f5a8d3"/>
+    <path d="M-30-6q30 24 60 0" fill="none" stroke="#ced9ff" stroke-linecap="round" stroke-width="5"/>
+    <path d="M-62 51v38m124-38v38" stroke="#d5a7f4" stroke-width="12" stroke-linecap="round"/>
+    <rect x="-78" y="85" width="52" height="25" rx="12" fill="#222c4d" stroke="#86dfe5" stroke-opacity=".6"/><rect x="26" y="85" width="52" height="25" rx="12" fill="#222c4d" stroke="#86dfe5" stroke-opacity=".6"/>
+    <path d="M-104-53h-24m233 0h24" stroke="#8ee9e8" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <g fill="none" stroke="#88e7e4" stroke-width="2"><path d="M191 239 131 278h-28m346-43 53 37h36"/><circle cx="100" cy="278" r="4" fill="#88e7e4"/><circle cx="558" cy="272" r="4" fill="#b89aff"/></g>
+  <text x="319" y="396" text-anchor="middle" fill="#9ea8cb" font-family="monospace" font-size="9" letter-spacing="3">SENSE / DECIDE / ACT</text>
+</svg>

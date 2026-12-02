@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-labelledby="title desc">
+  <title id="title">Browser engine illustration</title><desc id="desc">A layered browser window with rendered panels and a fast signal.</desc>
+  <defs>
+    <linearGradient id="window" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#26315c"/><stop offset="1" stop-color="#262449"/></linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#16263c"/><stop offset="1" stop-color="#1b1835"/></linearGradient>
+    <linearGradient id="signal" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#64e0ed"/><stop offset="1" stop-color="#c287ff"/></linearGradient>
+    <filter id="shadow"><feGaussianBlur stdDeviation="13"/></filter>
+  </defs>
+  <ellipse cx="331" cy="362" rx="220" ry="27" fill="#8f6df4" opacity=".17" filter="url(#shadow)"/>
+  <path d="M94 122h369a17 17 0 0 1 17 17v232H94z" fill="#191c35" stroke="#847ae0" stroke-opacity=".45" transform="rotate(-6 290 245)"/>
+  <g transform="rotate(4 323 220)">
+    <rect x="117" y="78" width="414" height="279" rx="22" fill="url(#window)" stroke="#a78bfa" stroke-opacity=".65" stroke-width="2"/>
+    <path d="M117 102a24 24 0 0 1 24-24h366a24 24 0 0 1 24 24v33H117z" fill="#252744"/>
+    <circle cx="142" cy="105" r="5" fill="#ff7a91"/><circle cx="160" cy="105" r="5" fill="#ffc46b"/><circle cx="178" cy="105" r="5" fill="#59dba9"/>
+    <rect x="222" y="94" width="190" height="22" rx="11" fill="#13182c" stroke="#7774c0" stroke-opacity=".45"/>
+    <circle cx="239" cy="105" r="4" fill="#6ae0d8"/><path d="M250 105h105" stroke="#9ca8c4" stroke-opacity=".38" stroke-width="4" stroke-linecap="round"/>
+    <rect x="137" y="151" width="374" height="183" rx="8" fill="url(#screen)"/>
+    <rect x="156" y="173" width="102" height="138" rx="6" fill="#2e3566" stroke="#8c83f3" stroke-opacity=".5"/>
+    <circle cx="207" cy="220" r="25" fill="#8a68e5" opacity=".8"/><path d="M185 265h43m-35 12h28" stroke="#b9b5ff" stroke-opacity=".68" stroke-width="5" stroke-linecap="round"/>
+    <rect x="277" y="174" width="199" height="14" rx="7" fill="#717be0" opacity=".7"/><rect x="277" y="199" width="157" height="7" rx="3.5" fill="#8993b2" opacity=".44"/>
+    <rect x="277" y="222" width="87" height="64" rx="7" fill="#147d91" opacity=".54"/><rect x="376" y="222" width="100" height="64" rx="7" fill="#8050aa" opacity=".52"/>
+    <path d="M290 272v-23l13 9 12-18 13 10 18-20" fill="none" stroke="#89eeec" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path d="M80 296c51 0 65-53 110-53m356-39c19 0 34-14 52-14" fill="none" stroke="url(#signal)" stroke-width="2" stroke-dasharray="3 10" stroke-linecap="round"/>
+  <circle cx="84" cy="296" r="5" fill="#67e8f9"/><circle cx="597" cy="190" r="5" fill="#ec8dde"/>
+</svg>

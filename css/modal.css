@@ -1,0 +1,16 @@
+/* Accessible OOP concept dialog. */
+.concept-modal[hidden] { display: none; }
+.concept-modal { position: fixed; z-index: 80; inset: 0; display: grid; place-items: center; padding: 22px; }
+.modal-backdrop { position: absolute; inset: 0; background: rgba(3,5,13,.78); backdrop-filter: blur(9px); animation: modal-fade-in .18s ease both; }
+.modal-dialog { position: relative; width: min(100%, 520px); overflow: hidden; padding: 0 27px 22px; color: #f3f4ff; border: 1px solid rgba(255,255,255,.17); border-radius: 22px; background: radial-gradient(ellipse at 85% 0%,rgba(99,102,241,.17),transparent 45%),#121827; box-shadow: 0 28px 95px rgba(0,0,0,.52),0 0 45px rgba(99,102,241,.1); animation: modal-rise-in .23s cubic-bezier(.2,.8,.2,1) both; }
+.modal-topline { display: flex; height: 49px; align-items: center; justify-content: space-between; color: #99a3bc; border-bottom: 1px solid rgba(255,255,255,.09); font-size: 7px; font-weight: 800; letter-spacing: .14em; }
+.modal-close { display: grid; width: 30px; height: 30px; place-items: center; color: #cad1e0; border: 1px solid rgba(255,255,255,.12); border-radius: 8px; background: rgba(255,255,255,.045); font-size: 21px; cursor: pointer; transition: color .2s,border-color .2s,background .2s; }
+.modal-close:hover { color: #fff; border-color: rgba(236,72,153,.45); background: rgba(236,72,153,.13); }
+.modal-index { margin: 25px 0 7px; color: #d2a8ff; font-size: 8px; font-weight: 800; letter-spacing: .14em; }
+.modal-dialog h2 { margin-bottom: 12px; font-size: clamp(2rem,6vw,2.8rem); }
+.modal-description { max-width: 430px; margin-bottom: 20px; color: #a5aec2; font-size: 11px; line-height: 1.8; }
+.modal-code { margin: 0; padding: 15px; overflow-x: auto; color: #dce7f2; border: 1px solid rgba(255,255,255,.085); border-radius: 10px; background: rgba(3,8,16,.52); font-size: 10px; line-height: 1.8; }
+.modal-foot { display: flex; justify-content: space-between; gap: 10px; margin-top: 19px; color: #77839c; font-size: 6px; font-weight: 800; letter-spacing: .12em; }
+@keyframes modal-fade-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes modal-rise-in { from { opacity: 0; transform: translateY(14px) scale(.98); } to { opacity: 1; transform: translateY(0) scale(1); } }
+@media (max-width: 480px) { .concept-modal { padding: 13px; } .modal-dialog { padding-inline: 18px; } .modal-code { font-size: 9px; } }

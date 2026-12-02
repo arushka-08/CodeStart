@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-labelledby="title desc">
+  <title id="title">Operating system illustration</title><desc id="desc">A glowing processor with connected layers of system services.</desc>
+  <defs>
+    <linearGradient id="chip" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#64e7e7"/><stop offset=".55" stop-color="#7784f8"/><stop offset="1" stop-color="#c276ef"/></linearGradient>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#28385a"/><stop offset="1" stop-color="#191e36"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+  <ellipse cx="318" cy="343" rx="200" ry="35" fill="#6585f5" opacity=".2" filter="url(#glow)"/>
+  <g fill="none" stroke="#7b8fe8" stroke-opacity=".5" stroke-width="2">
+    <path d="M320 73v47m0 74v35m0 75v29M201 220h60m118 0h61M231 129l46 45m85 86 48 48M407 130l-50 45m-86 83-42 44"/>
+    <path d="M168 112h74M399 111h74M169 316h75M400 317h73" stroke-dasharray="4 8"/>
+  </g>
+  <g fill="#6fe6e0"><circle cx="320" cy="112" r="5"/><circle cx="261" cy="220" r="5"/><circle cx="380" cy="220" r="5"/><circle cx="320" cy="284" r="5"/></g>
+  <g>
+    <rect x="258" y="158" width="124" height="124" rx="19" fill="#131c32" stroke="url(#chip)" stroke-width="3"/>
+    <rect x="276" y="176" width="88" height="88" rx="11" fill="url(#tile)" stroke="#87e4ea" stroke-opacity=".35"/>
+    <path d="M294 197h52v46h-52zM283 207h11m52 20h11m-52 26v11m30-91v11m-30 0v-12m30 82v12m-48-54h-12m83 23h12" fill="none" stroke="#95f2eb" stroke-linecap="round" stroke-width="3"/>
+    <text x="320" y="230" text-anchor="middle" fill="#e6fdff" font-family="monospace" font-size="17" font-weight="700">CPU</text>
+  </g>
+  <g font-family="monospace" font-size="9" font-weight="700" text-anchor="middle">
+    <rect x="105" y="86" width="106" height="53" rx="11" fill="#202a4a" stroke="#9281ed" stroke-opacity=".7"/><text x="158" y="109" fill="#c8baff">USER SPACE</text><text x="158" y="125" fill="#7bd7df" font-size="7">APP / PROCESS</text>
+    <rect x="429" y="85" width="106" height="53" rx="11" fill="#202a4a" stroke="#d275cf" stroke-opacity=".7"/><text x="482" y="108" fill="#f0b2dd">KERNEL</text><text x="482" y="124" fill="#7bd7df" font-size="7">SCHEDULER</text>
+    <rect x="105" y="291" width="106" height="53" rx="11" fill="#202a4a" stroke="#57c8cf" stroke-opacity=".7"/><text x="158" y="314" fill="#a4f4ea">MEMORY</text><text x="158" y="330" fill="#b7bcd4" font-size="7">ALLOCATOR</text>
+    <rect x="429" y="291" width="106" height="53" rx="11" fill="#202a4a" stroke="#e89b65" stroke-opacity=".7"/><text x="482" y="314" fill="#ffd4a8">DRIVERS</text><text x="482" y="330" fill="#b7bcd4" font-size="7">DEVICE I/O</text>
+  </g>
+  <circle cx="320" cy="220" r="99" fill="none" stroke="#a78bfa" stroke-opacity=".15" stroke-dasharray="3 9"/>
+</svg>

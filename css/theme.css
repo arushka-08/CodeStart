@@ -1,0 +1,32 @@
+/* Shared theme control and light palette. */
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f7f8fc;
+  --bg-soft: #eef1f8;
+  --surface: #ffffff;
+  --surface-raised: #f4f5fb;
+  --surface-glass: rgba(255, 255, 255, .82);
+  --text: #17172c;
+  --muted: #566078;
+  --quiet: #8189a0;
+  --line: rgba(35, 42, 74, .12);
+  --line-strong: rgba(35, 42, 74, .2);
+  --indigo: #5455de;
+  --violet: #7547d8;
+  --pink: #d73691;
+  --shadow: 0 20px 60px rgba(31, 37, 69, .12);
+  --glow: 0 10px 30px rgba(99, 102, 241, .13);
+}
+:root[data-theme="light"] body { background: radial-gradient(ellipse at 83% -10%, rgba(129, 140, 248, .18), transparent 38rem), radial-gradient(ellipse at 0% 35%, rgba(236, 72, 153, .06), transparent 28rem), var(--bg); }
+:root[data-theme="light"] body::before { opacity: .18; }
+:root[data-theme="light"] .brand-mark { color: #3b3483; }
+:root[data-theme="light"] .button-primary { color: #fff; }
+:root[data-theme="light"] .code-window,
+:root[data-theme="light"] .code-lab-window,
+:root[data-theme="light"] .conversion-output { color: #eff2ff; }
+:root[data-theme="light"] .code-window { background: #141c2c; }
+:root[data-theme="light"] .window-top,
+:root[data-theme="light"] .window-footer { color: #9ba8c2; }
+:root[data-theme="light"] .nav-link:hover,
+:root[data-theme="light"] .nav-link.is-current { color: #17172c; background: rgba(67, 75, 130, .07); }
+:root[data-theme="light"] .gradient-text { background-image: linear-gradient(100deg, #5556df 4%, #8250d6 54%, #d73691 96%); }
