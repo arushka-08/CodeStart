@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   C++ | CodeStart
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+  <script defer="" src="js/common.js">
+  </script>
+  <script defer="" src="js/cpp.js">
+  </script>
+ </head>
+ <body>
+  <a class="skip" href="#main">
+   Skip to content
+  </a>
+  <header class="header">
+   <div class="shell header-inner">
+    <a class="brand" href="index.html">
+     <span class="brand-icon">
+      &lt;/&gt;
+     </span>
+     Code
+     <span>
+      Start.
+     </span>
+    </a>
+    <nav aria-label="Main navigation" class="nav" id="main-nav">
+     <a href="index.html">
+      Home
+     </a>
+     <a href="python.html">
+      Python
+     </a>
+     <a href="java.html">
+      Java
+     </a>
+     <a aria-current="page" href="cpp.html">
+      C++
+     </a>
+     <a href="assembly.html">
+      Assembly
+     </a>
+    </nav>
+    <div class="header-actions">
+     <button aria-label="Switch theme" aria-pressed="false" class="icon-button" id="theme-toggle" type="button">
+      ☀
+     </button>
+     <a class="button small join" href="java.html#join">
+      Join course
+      <span aria-hidden="true">
+       ↗
+      </span>
+     </a>
+     <button aria-controls="main-nav" aria-expanded="false" aria-label="Open navigation" class="icon-button burger" id="burger" type="button">
+      ☰
+     </button>
+    </div>
+   </div>
+  </header>
+  <main id="main">
+   <section class="course-hero">
+    <div class="shell">
+     <a class="breadcrumb" href="index.html">
+      Home
+     </a>
+     <span class="muted">
+      / C++
+     </span>
+     <p class="eyebrow">
+      03 / LANGUAGE GUIDE
+     </p>
+     <h1>
+      Why learn C++?
+     </h1>
+     <p class="lede">
+      Explore compiled code, strong types and direct control over memory.
+     </p>
+    </div>
+   </section>
+   <section class="section">
+    <div class="shell">
+     <div class="split">
+      <div>
+       <h2>
+        Fast and powerful.
+       </h2>
+       <p>
+        C++ is compiled into machine code. It gives you control over memory and teaches you how computers work.
+       </p>
+       <h3>
+        Strong types
+       </h3>
+       <p>
+        Variables have types such as
+        <code>
+         int
+        </code>
+        ,
+        <code>
+         double
+        </code>
+        ,
+        <code>
+         bool
+        </code>
+        and
+        <code>
+         string
+        </code>
+        . The compiler detects many mistakes before execution.
+       </p>
+      </div>
+      <div class="terminal">
+       <div class="terminal-bar">
+        <span class="dots">
+         <i>
+         </i>
+         <i>
+         </i>
+         <i>
+         </i>
+        </span>
+        <span>
+         main.cpp
+        </span>
+        <span>
+         CODE
+        </span>
+       </div>
+       <pre><code>#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    cout &lt;&lt; "Hello, C++!" &lt;&lt; endl;
+    return 0;
+}</code></pre>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section class="section alt">
+    <div class="shell">
+     <div class="section-heading">
+      <h2>
+       Where C++ is used
+      </h2>
+     </div>
+     <div class="metric-grid">
+      <div class="card">
+       <p class="eyebrow">
+        01
+       </p>
+       <h3>
+        Game engines
+       </h3>
+      </div>
+      <div class="card">
+       <p class="eyebrow">
+        02
+       </p>
+       <h3>
+        Web browsers
+       </h3>
+      </div>
+      <div class="card">
+       <p class="eyebrow">
+        03
+       </p>
+       <h3>
+        Operating systems
+       </h3>
+      </div>
+      <div class="card">
+       <p class="eyebrow">
+        04
+       </p>
+       <h3>
+        Robots and embedded devices
+       </h3>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section class="section">
+    <div class="shell">
+     <p class="eyebrow">
+      LEARNING LAB / FAQ
+     </p>
+     <h2>
+      Common beginner mistakes.
+     </h2>
+     <div class="faq">
+      <article class="card faq-item">
+       <h3>
+        <button aria-controls="faq-0" aria-expanded="false" class="faq-toggle" type="button">
+         Forgetting the semicolon
+         <span aria-hidden="true">
+          +
+         </span>
+        </button>
+       </h3>
+       <div class="faq-panel" hidden="" id="faq-0">
+        <p>
+         Most statements end with
+         <code>
+          ;
+         </code>
+         . If it is missing, the compiler may report an error on the next line.
+        </p>
+       </div>
+      </article>
+      <article class="card faq-item">
+       <h3>
+        <button aria-controls="faq-1" aria-expanded="false" class="faq-toggle" type="button">
+         Mixing up = and ==
+         <span aria-hidden="true">
+          +
+         </span>
+        </button>
+       </h3>
+       <div class="faq-panel" hidden="" id="faq-1">
+        <p>
+         A single
+         <code>
+          =
+         </code>
+         assigns a value;
+         <code>
+          ==
+         </code>
+         compares two values.
+        </p>
+       </div>
+      </article>
+      <article class="card faq-item">
+       <h3>
+        <button aria-controls="faq-2" aria-expanded="false" class="faq-toggle" type="button">
+         Using an uninitialized variable
+         <span aria-hidden="true">
+          +
+         </span>
+        </button>
+       </h3>
+       <div class="faq-panel" hidden="" id="faq-2">
+        <p>
+         Initialize a local variable before reading its value, for example
+         <code>
+          int x = 0;
+         </code>
+         .
+        </p>
+       </div>
+      </article>
+      <article class="card faq-item">
+       <h3>
+        <button aria-controls="faq-3" aria-expanded="false" class="faq-toggle" type="button">
+         Forgetting #include
+         <span aria-hidden="true">
+          +
+         </span>
+        </button>
+       </h3>
+       <div class="faq-panel" hidden="" id="faq-3">
+        <p>
+         To use
+         <code>
+          std::cout
+         </code>
+         , include
+         <code>
+          &lt;iostream&gt;
+         </code>
+         .
+        </p>
+       </div>
+      </article>
+     </div>
+    </div>
+   </section>
+   <button aria-label="Scroll to top" class="icon-button to-top" hidden="" id="to-top" type="button">
+    ↑
+   </button>
+  </main>
+  <footer>
+   <div class="shell footer-grid">
+    <div>
+     <a class="brand" href="index.html">
+      <span class="brand-icon">
+       &lt;/&gt;
+      </span>
+      Code
+      <span>
+       Start.
+      </span>
+     </a>
+     <p>
+      Small steps. Real skills. Your first chapter in programming.
+     </p>
+    </div>
+    <div>
+     <h2>
+      Explore
+     </h2>
+     <nav aria-label="Footer navigation" class="footer-nav">
+      <a href="index.html">
+       Home
+      </a>
+      <a href="python.html">
+       Python
+      </a>
+      <a href="java.html">
+       Java
+      </a>
+      <a href="cpp.html">
+       C++
+      </a>
+      <a href="assembly.html">
+       Assembly
+      </a>
+     </nav>
+    </div>
+    <div>
+     <h2>
+      About the project
+     </h2>
+     <p>
+      Fundamentals of Web Technologies
+      <br/>
+      Midterm 2 · Student learning platform
+     </p>
+     <a href="java.html#join">
+      Try the course registration demo ↗
+     </a>
+    </div>
+   </div>
+   <div class="shell footer-bottom">
+    © 2026 CodeStart
+    <span>
+     Built for curious minds.
+    </span>
+   </div>
+  </footer>
+ </body>
+</html>

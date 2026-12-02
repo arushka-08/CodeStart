@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Java | CodeStart
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+  <script defer="" src="js/common.js">
+  </script>
+  <script defer="" src="js/java.js">
+  </script>
+ </head>
+ <body>
+  <a class="skip" href="#main">
+   Skip to content
+  </a>
+  <header class="header">
+   <div class="shell header-inner">
+    <a class="brand" href="index.html">
+     <span class="brand-icon">
+      &lt;/&gt;
+     </span>
+     Code
+     <span>
+      Start.
+     </span>
+    </a>
+    <nav aria-label="Main navigation" class="nav" id="main-nav">
+     <a href="index.html">
+      Home
+     </a>
+     <a href="python.html">
+      Python
+     </a>
+     <a aria-current="page" href="java.html">
+      Java
+     </a>
+     <a href="cpp.html">
+      C++
+     </a>
+     <a href="assembly.html">
+      Assembly
+     </a>
+    </nav>
+    <div class="header-actions">
+     <button aria-label="Switch theme" aria-pressed="false" class="icon-button" id="theme-toggle" type="button">
+      ☀
+     </button>
+     <a class="button small join" href="java.html#join">
+      Join course
+      <span aria-hidden="true">
+       ↗
+      </span>
+     </a>
+     <button aria-controls="main-nav" aria-expanded="false" aria-label="Open navigation" class="icon-button burger" id="burger" type="button">
+      ☰
+     </button>
+    </div>
+   </div>
+  </header>
+  <main id="main">
+   <section class="course-hero">
+    <div class="shell">
+     <a class="breadcrumb" href="index.html">
+      Home
+     </a>
+     <span class="muted">
+      / Java
+     </span>
+     <p class="eyebrow">
+      02 / LANGUAGE GUIDE
+     </p>
+     <h1>
+      Java at a glance.
+     </h1>
+     <p class="lede">
+      Learn the building blocks of a versatile, class-based language.
+     </p>
+    </div>
+   </section>
+   <section class="section">
+    <div class="shell">
+     <div class="metric-grid">
+      <div class="card">
+       <h2 class="metric">
+        1995
+       </h2>
+       <p>
+        First released by Sun Microsystems
+       </p>
+      </div>
+      <div class="card">
+       <h2 class="metric">
+        JVM
+       </h2>
+       <p>
+        Runs on Windows, macOS and Linux
+       </p>
+      </div>
+      <div class="card">
+       <h2 class="metric">
+        OOP
+       </h2>
+       <p>
+        Organizes code in classes
+       </p>
+      </div>
+      <div class="card">
+       <h2 class="metric">
+        Typed
+       </h2>
+       <p>
+        Checks types before running
+       </p>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section class="section alt">
+    <div class="shell">
+     <div class="split">
+      <div>
+       <p class="eyebrow">
+        FIRST PROGRAM
+       </p>
+       <h2>
+        Read it line by line.
+       </h2>
+       <p>
+        Every Java program lives in a class. The
+        <code>
+         main
+        </code>
+        method is where it starts, and
+        <code>
+         System.out.println
+        </code>
+        prints a line of text.
+       </p>
+      </div>
+      <div class="terminal">
+       <div class="terminal-bar">
+        <span class="dots">
+         <i>
+         </i>
+         <i>
+         </i>
+         <i>
+         </i>
+        </span>
+        <span>
+         Hello.java
+        </span>
+        <span>
+         CODE
+        </span>
+       </div>
+       <pre><code>public class Hello {
+    public static void main(String[] args) {
+        System.out.println("Hello, Java!");
+    }
+}</code></pre>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section class="section" id="join">
+    <div class="shell">
+     <div class="split registration">
+      <div>
+       <p class="eyebrow">
+        LEARNING LAB / REGISTRATION
+       </p>
+       <h2>
+        Make your next move.
+       </h2>
+       <p class="lede">
+        Try the registration experience for CodeStart. Choose a language and tell us about your learning goals.
+       </p>
+       <div class="note">
+        <strong>
+         Midterm 2 demo
+        </strong>
+        <p>
+         No account is created, and nothing is sent or stored. Use example information only. Real sign-in and SQL integration are planned for the final project.
+        </p>
+       </div>
+      </div>
+      <form class="card form" id="join-form" novalidate="">
+       <h3>
+        Course registration
+       </h3>
+       <div>
+        <label for="student-name">
+         Full name *
+        </label>
+        <input aria-describedby="name-error" id="student-name" name="name" placeholder="Alex Example" required=""/>
+        <p class="error" id="name-error">
+        </p>
+       </div>
+       <div>
+        <label for="email">
+         Email *
+        </label>
+        <input aria-describedby="email-error" id="email" name="email" placeholder="alex@example.com" required="" type="email"/>
+        <p class="error" id="email-error">
+        </p>
+       </div>
+       <div>
+        <label for="course">
+         Language *
+        </label>
+        <select aria-describedby="course-error" id="course" name="course" required="">
+         <option value="">
+          Choose a language
+         </option>
+         <option>
+          Python
+         </option>
+         <option>
+          Java
+         </option>
+         <option>
+          C++
+         </option>
+         <option>
+          Assembly
+         </option>
+        </select>
+        <p class="error" id="course-error">
+        </p>
+       </div>
+       <div>
+        <label for="study-hours">
+         Study hours per week (1–40) *
+        </label>
+        <input aria-describedby="hours-error" id="study-hours" max="40" min="1" name="hours" required="" step="1" type="number"/>
+        <p class="error" id="hours-error">
+        </p>
+       </div>
+       <div>
+        <label for="motivation">
+         Your learning goals (optional)
+        </label>
+        <textarea aria-describedby="counter motivation-error" id="motivation" name="motivation" placeholder="I want to learn…" rows="4"></textarea>
+        <p aria-live="polite" class="counter" id="counter">
+         0 / 300
+        </p>
+        <p class="error" id="motivation-error">
+        </p>
+       </div>
+       <button class="button" type="submit">
+        Try registration ↗
+       </button>
+       <p class="success" id="form-success" role="status">
+       </p>
+      </form>
+     </div>
+    </div>
+   </section>
+  </main>
+  <footer>
+   <div class="shell footer-grid">
+    <div>
+     <a class="brand" href="index.html">
+      <span class="brand-icon">
+       &lt;/&gt;
+      </span>
+      Code
+      <span>
+       Start.
+      </span>
+     </a>
+     <p>
+      Small steps. Real skills. Your first chapter in programming.
+     </p>
+    </div>
+    <div>
+     <h2>
+      Explore
+     </h2>
+     <nav aria-label="Footer navigation" class="footer-nav">
+      <a href="index.html">
+       Home
+      </a>
+      <a href="python.html">
+       Python
+      </a>
+      <a href="java.html">
+       Java
+      </a>
+      <a href="cpp.html">
+       C++
+      </a>
+      <a href="assembly.html">
+       Assembly
+      </a>
+     </nav>
+    </div>
+    <div>
+     <h2>
+      About the project
+     </h2>
+     <p>
+      Fundamentals of Web Technologies
+      <br/>
+      Midterm 2 · Student learning platform
+     </p>
+     <a href="java.html#join">
+      Try the course registration demo ↗
+     </a>
+    </div>
+   </div>
+   <div class="shell footer-bottom">
+    © 2026 CodeStart
+    <span>
+     Built for curious minds.
+    </span>
+   </div>
+  </footer>
+ </body>
+</html>

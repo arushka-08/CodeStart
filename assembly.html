@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Assembly | CodeStart
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+  <script defer="" src="js/common.js">
+  </script>
+  <script defer="" src="js/assembly.js">
+  </script>
+ </head>
+ <body>
+  <a class="skip" href="#main">
+   Skip to content
+  </a>
+  <header class="header">
+   <div class="shell header-inner">
+    <a class="brand" href="index.html">
+     <span class="brand-icon">
+      &lt;/&gt;
+     </span>
+     Code
+     <span>
+      Start.
+     </span>
+    </a>
+    <nav aria-label="Main navigation" class="nav" id="main-nav">
+     <a href="index.html">
+      Home
+     </a>
+     <a href="python.html">
+      Python
+     </a>
+     <a href="java.html">
+      Java
+     </a>
+     <a href="cpp.html">
+      C++
+     </a>
+     <a aria-current="page" href="assembly.html">
+      Assembly
+     </a>
+    </nav>
+    <div class="header-actions">
+     <button aria-label="Switch theme" aria-pressed="false" class="icon-button" id="theme-toggle" type="button">
+      ☀
+     </button>
+     <a class="button small join" href="java.html#join">
+      Join course
+      <span aria-hidden="true">
+       ↗
+      </span>
+     </a>
+     <button aria-controls="main-nav" aria-expanded="false" aria-label="Open navigation" class="icon-button burger" id="burger" type="button">
+      ☰
+     </button>
+    </div>
+   </div>
+  </header>
+  <main id="main">
+   <section class="course-hero">
+    <div class="shell">
+     <a class="breadcrumb" href="index.html">
+      Home
+     </a>
+     <span class="muted">
+      / Assembly
+     </span>
+     <p class="eyebrow">
+      04 / LANGUAGE GUIDE
+     </p>
+     <h1>
+      Inside the CPU.
+     </h1>
+     <p class="lede">
+      Assembly reveals how a processor works, one instruction at a time.
+     </p>
+    </div>
+   </section>
+   <section class="section">
+    <div class="shell">
+     <div class="split">
+      <div>
+       <h2>
+        Talking directly to the CPU.
+       </h2>
+       <p>
+        Assembly is a low-level language. Instructions copy values, add numbers and control program flow. It is used in kernels, drivers and embedded devices.
+       </p>
+       <p>
+        Registers are tiny, fast storage cells in a CPU. x86 and ARM use different instruction sets; this guide uses x86.
+       </p>
+      </div>
+      <div class="terminal">
+       <div class="terminal-bar">
+        <span class="dots">
+         <i>
+         </i>
+         <i>
+         </i>
+         <i>
+         </i>
+        </span>
+        <span>
+         example.asm
+        </span>
+        <span>
+         CODE
+        </span>
+       </div>
+       <pre><code>mov eax, 5   ; put 5 into eax
+add eax, 3   ; eax is now 8</code></pre>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section class="section alt">
+    <div class="shell">
+     <h2>
+      Common x86 instructions
+     </h2>
+     <div aria-label="Instruction table" class="table-wrap" role="region" tabindex="0">
+      <table>
+       <caption>
+        Assembly cheat sheet
+       </caption>
+       <thead>
+        <tr>
+         <th scope="col">
+          Instruction
+         </th>
+         <th scope="col">
+          What it does
+         </th>
+         <th scope="col">
+          Example
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <td>
+          <code>
+           mov
+          </code>
+         </td>
+         <td>
+          Copies a value into a register
+         </td>
+         <td>
+          <code>
+           mov eax, 5
+          </code>
+         </td>
+        </tr>
+        <tr>
+         <td>
+          <code>
+           add
+          </code>
+         </td>
+         <td>
+          Adds two values
+         </td>
+         <td>
+          <code>
+           add eax, 3
+          </code>
+         </td>
+        </tr>
+        <tr>
+         <td>
+          <code>
+           sub
+          </code>
+         </td>
+         <td>
+          Subtracts a value
+         </td>
+         <td>
+          <code>
+           sub eax, 1
+          </code>
+         </td>
+        </tr>
+        <tr>
+         <td>
+          <code>
+           cmp
+          </code>
+         </td>
+         <td>
+          Compares two values
+         </td>
+         <td>
+          <code>
+           cmp eax, 10
+          </code>
+         </td>
+        </tr>
+        <tr>
+         <td>
+          <code>
+           jmp
+          </code>
+         </td>
+         <td>
+          Jumps to another label
+         </td>
+         <td>
+          <code>
+           jmp start
+          </code>
+         </td>
+        </tr>
+        <tr>
+         <td>
+          <code>
+           call
+          </code>
+         </td>
+         <td>
+          Calls a function
+         </td>
+         <td>
+          <code>
+           call print
+          </code>
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+    </div>
+   </section>
+   <section class="section">
+    <div class="shell">
+     <div class="split">
+      <div>
+       <p class="eyebrow">
+        LEARNING LAB / CALCULATOR
+       </p>
+       <h2>
+        Think in binary.
+       </h2>
+       <p>
+        Enter a whole decimal number to see how it is represented in different number systems.
+       </p>
+      </div>
+      <div class="card form">
+       <label for="decimal">
+        Decimal number (0–4,294,967,295)
+       </label>
+       <input id="decimal" max="4294967295" min="0" step="1" type="number" value="42"/>
+       <p class="error" id="number-error" role="status">
+       </p>
+       <dl class="number-results">
+        <div>
+         <dt>
+          Binary / base 2
+         </dt>
+         <dd id="binary">
+          101010
+         </dd>
+        </div>
+        <div>
+         <dt>
+          Hex / base 16
+         </dt>
+         <dd id="hex">
+          0x2A
+         </dd>
+        </div>
+        <div>
+         <dt>
+          Octal / base 8
+         </dt>
+         <dd id="octal">
+          52
+         </dd>
+        </div>
+       </dl>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section class="section alt">
+    <div class="shell">
+     <div class="section-heading">
+      <div>
+       <p class="eyebrow">
+        LEARNING LAB / GALLERY
+       </p>
+       <h2>
+        Explore the machine.
+       </h2>
+      </div>
+      <p>
+       Use the arrows or keyboard to explore four original diagrams.
+      </p>
+     </div>
+     <div aria-label="CPU diagram gallery" class="card gallery" id="gallery" role="region" tabindex="0">
+      <img alt="Diagram of CPU components" id="gallery-image" src="images/cpu.svg"/>
+      <div class="gallery-info">
+       <p class="eyebrow" id="gallery-count">
+        01 / 04
+       </p>
+       <h3 id="gallery-title">
+        CPU architecture
+       </h3>
+       <p id="gallery-caption">
+        The control unit coordinates instructions, and the ALU performs calculations.
+       </p>
+       <div class="button-row">
+        <button class="button secondary" id="prev" type="button">
+         ← Previous
+        </button>
+        <button class="button" id="next" type="button">
+         Next →
+        </button>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+  </main>
+  <footer>
+   <div class="shell footer-grid">
+    <div>
+     <a class="brand" href="index.html">
+      <span class="brand-icon">
+       &lt;/&gt;
+      </span>
+      Code
+      <span>
+       Start.
+      </span>
+     </a>
+     <p>
+      Small steps. Real skills. Your first chapter in programming.
+     </p>
+    </div>
+    <div>
+     <h2>
+      Explore
+     </h2>
+     <nav aria-label="Footer navigation" class="footer-nav">
+      <a href="index.html">
+       Home
+      </a>
+      <a href="python.html">
+       Python
+      </a>
+      <a href="java.html">
+       Java
+      </a>
+      <a href="cpp.html">
+       C++
+      </a>
+      <a href="assembly.html">
+       Assembly
+      </a>
+     </nav>
+    </div>
+    <div>
+     <h2>
+      About the project
+     </h2>
+     <p>
+      Fundamentals of Web Technologies
+      <br/>
+      Midterm 2 · Student learning platform
+     </p>
+     <a href="java.html#join">
+      Try the course registration demo ↗
+     </a>
+    </div>
+   </div>
+   <div class="shell footer-bottom">
+    © 2026 CodeStart
+    <span>
+     Built for curious minds.
+    </span>
+   </div>
+  </footer>
+ </body>
+</html>

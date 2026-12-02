@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Python | CodeStart
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+  <script defer="" src="js/common.js">
+  </script>
+  <script defer="" src="js/python.js">
+  </script>
+ </head>
+ <body>
+  <a class="skip" href="#main">
+   Skip to content
+  </a>
+  <header class="header">
+   <div class="shell header-inner">
+    <a class="brand" href="index.html">
+     <span class="brand-icon">
+      &lt;/&gt;
+     </span>
+     Code
+     <span>
+      Start.
+     </span>
+    </a>
+    <nav aria-label="Main navigation" class="nav" id="main-nav">
+     <a href="index.html">
+      Home
+     </a>
+     <a aria-current="page" href="python.html">
+      Python
+     </a>
+     <a href="java.html">
+      Java
+     </a>
+     <a href="cpp.html">
+      C++
+     </a>
+     <a href="assembly.html">
+      Assembly
+     </a>
+    </nav>
+    <div class="header-actions">
+     <button aria-label="Switch theme" aria-pressed="false" class="icon-button" id="theme-toggle" type="button">
+      ☀
+     </button>
+     <a class="button small join" href="java.html#join">
+      Join course
+      <span aria-hidden="true">
+       ↗
+      </span>
+     </a>
+     <button aria-controls="main-nav" aria-expanded="false" aria-label="Open navigation" class="icon-button burger" id="burger" type="button">
+      ☰
+     </button>
+    </div>
+   </div>
+  </header>
+  <main id="main">
+   <section class="course-hero">
+    <div class="shell">
+     <a class="breadcrumb" href="index.html">
+      Home
+     </a>
+     <span class="muted">
+      / Python
+     </span>
+     <p class="eyebrow">
+      01 / LANGUAGE GUIDE
+     </p>
+     <h1>
+      Start with Python.
+     </h1>
+     <p class="lede">
+      Learn the fundamentals through eight searchable lessons and practical examples.
+     </p>
+    </div>
+   </section>
+   <section class="section alt" id="python-basics">
+    <div class="shell">
+     <div class="section-heading">
+      <div>
+       <p class="eyebrow">
+        02 / PYTHON LEARNING PATH
+       </p>
+       <h2>
+        Start with the essentials.
+       </h2>
+      </div>
+      <p>
+       Search the eight lessons or sort them to find your next topic.
+      </p>
+     </div>
+     <div class="controls">
+      <div>
+       <label for="lesson-search">
+        Search lessons
+       </label>
+       <input id="lesson-search" placeholder="Try loops, functions…" type="search"/>
+      </div>
+      <div>
+       <label for="lesson-sort">
+        Sort by name
+       </label>
+       <select id="lesson-sort">
+        <option value="default">
+         Learning order
+        </option>
+        <option value="asc">
+         A → Z
+        </option>
+        <option value="desc">
+         Z → A
+        </option>
+       </select>
+      </div>
+     </div>
+     <p class="muted" id="lesson-status" role="status">
+      Loading…
+     </p>
+     <div class="lesson-grid" id="lesson-cards">
+     </div>
+     <noscript>
+      <p>
+       Enable JavaScript to view the lesson catalog.
+      </p>
+     </noscript>
+    </div>
+   </section>
+   <section class="section">
+    <div class="shell">
+     <div class="split">
+      <div>
+       <p class="eyebrow">
+        03 / FIRST PROGRAM
+       </p>
+       <h2>
+        Your first Python program.
+       </h2>
+       <p>
+        Python code is short and easy to read. This program asks for your name and greets you.
+       </p>
+       <ul>
+        <li>
+         <code>
+          input()
+         </code>
+         reads text.
+        </li>
+        <li>
+         <code>
+          print()
+         </code>
+         shows output.
+        </li>
+        <li>
+         An f-string inserts a variable into text.
+        </li>
+       </ul>
+      </div>
+      <div class="terminal">
+       <div class="terminal-bar">
+        <span class="dots">
+         <i>
+         </i>
+         <i>
+         </i>
+         <i>
+         </i>
+        </span>
+        <span>
+         first.py
+        </span>
+        <span>
+         CODE
+        </span>
+       </div>
+       <pre><code>name = input("Your name: ")
+print(f"Hello, {name}!")</code></pre>
+      </div>
+     </div>
+    </div>
+   </section>
+  </main>
+  <footer>
+   <div class="shell footer-grid">
+    <div>
+     <a class="brand" href="index.html">
+      <span class="brand-icon">
+       &lt;/&gt;
+      </span>
+      Code
+      <span>
+       Start.
+      </span>
+     </a>
+     <p>
+      Small steps. Real skills. Your first chapter in programming.
+     </p>
+    </div>
+    <div>
+     <h2>
+      Explore
+     </h2>
+     <nav aria-label="Footer navigation" class="footer-nav">
+      <a href="index.html">
+       Home
+      </a>
+      <a href="python.html">
+       Python
+      </a>
+      <a href="java.html">
+       Java
+      </a>
+      <a href="cpp.html">
+       C++
+      </a>
+      <a href="assembly.html">
+       Assembly
+      </a>
+     </nav>
+    </div>
+    <div>
+     <h2>
+      About the project
+     </h2>
+     <p>
+      Fundamentals of Web Technologies
+      <br/>
+      Midterm 2 · Student learning platform
+     </p>
+     <a href="java.html#join">
+      Try the course registration demo ↗
+     </a>
+    </div>
+   </div>
+   <div class="shell footer-bottom">
+    © 2026 CodeStart
+    <span>
+     Built for curious minds.
+    </span>
+   </div>
+  </footer>
+ </body>
+</html>
