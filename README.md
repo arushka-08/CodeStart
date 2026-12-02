@@ -14,7 +14,7 @@ Open this folder in VS Code and use Live Server, or run `python -m http.server 8
 | Python member (replace with name) | R3 Cards from JSON + search | Sort by name both ways | python.html / js/python.js |
 | Java member (replace with name) | R4 Form validation | Character counter | java.html / js/java.js |
 | C++ member (replace with name) | Accordion | Scroll-to-top | cpp.html / js/cpp.js |
-| Assembly member (replace with name) | Number converter | Gallery | assembly.html / js/assembly.js |
+| Aliakbar Abdurrakhman | Number converter | Gallery | assembly.html / js/assembly.js |
 
 The eight Python lessons load from `data/items.json` with async/await, loading and error states (bonus option). Registration is a demonstration only: no data is transmitted or saved. No real account or SQL backend yet.
 
