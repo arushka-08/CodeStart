@@ -32,6 +32,6 @@ images/           Favicon and SVG illustrations
 | --- | --- | --- | --- |
 | M1 | R1 Burger menu; R3 Project cards from data with search and filter | `js/common.js`, `js/data.js`, `js/home.js`, `css/home.css` | All pages; Home |
 | M2 | R2 Dark/light theme (`localStorage`); Python concept tabs | `js/common.js`, `js/python.js`, `css/theme.css`, `css/python.css` | All pages; Python |
-| M3 | 32-bit EAX converter; Scroll-to-top button | `js/assembly.js`, `js/scrolltop.js`, `css/assembly.css`, `css/scrolltop.css` | Assembly |
+| Aliakbar Abdurrakhman | 32-bit EAX converter; Scroll-to-top button | `js/assembly.js`, `js/scrolltop.js`, `css/assembly.css`, `css/scrolltop.css` | Assembly |
 | M4 | R4 Starter-plan form validation; Live character counter | `js/java.js`, `css/java.css` | Java |
 | M5 | C++ use-case slider; Java OOP modal window | `js/cpp.js`, `js/modal.js`, `css/cpp.css`, `css/modal.css` | C++; Java |
