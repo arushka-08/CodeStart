@@ -1,7 +1,5 @@
-/* Author: M1 | Purpose: safely render, search, and filter project ideas | Dependencies: js/data.js */
 "use strict";
 
-// R3: build the project library from data and filter it without injecting HTML.
 function initProjectCards() {
   const projectGrid = document.querySelector("#project-grid");
   if (!projectGrid) return;
