@@ -1,7 +1,5 @@
-/* Author: M3 | Purpose: validate and convert unsigned 32-bit values for EAX | Dependencies: none */
 "use strict";
 
-// Extra feature: validate an unsigned value and render its 32-bit EAX forms.
 function initAssemblyConverter() {
   const form = document.querySelector("#converter-form");
   if (!form) return;
