@@ -1,7 +1,5 @@
-/* Author: M3 | Purpose: add an accessible scroll-to-top control on long pages | Dependencies: css/scrolltop.css */
 "use strict";
 
-// Extra feature: reveal one small return-to-top control after a long scroll.
 function initScrollToTop() {
   const mainContent = document.querySelector("main");
   if (!mainContent) return;
