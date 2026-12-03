@@ -1,4 +1,3 @@
-/* Author: M1 | Purpose: the source records for beginner project cards | Dependencies: none */
 "use strict";
 
 const projectsData = [
