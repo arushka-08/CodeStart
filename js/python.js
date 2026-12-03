@@ -1,7 +1,5 @@
-/* Author: M2 | Purpose: accessible Python concept tabs and arrow-key navigation | Dependencies: none */
 "use strict";
 
-// Extra feature: expose one Python concept at a time with WAI-ARIA tab behavior.
 function initPythonTabs() {
   const tabList = document.querySelector('[role="tablist"]');
   if (!tabList) return;
