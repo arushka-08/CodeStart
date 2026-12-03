@@ -1,7 +1,5 @@
-/* Author: M1 + M2 | Purpose: shared mobile navigation and saved color theme | Dependencies: none */
 "use strict";
 
-// R1: keep the mobile menu state and its accessible button state synchronized.
 function initBurgerMenu() {
   const burger = document.querySelector("#burger");
   const navigation = document.querySelector("#primary-nav");
