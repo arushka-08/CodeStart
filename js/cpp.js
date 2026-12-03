@@ -1,7 +1,5 @@
-/* Author: M5 | Purpose: control the C++ use-case slider and compiler-error accordion | Dependencies: local SVG illustrations */
 "use strict";
 
-// Extra feature: make the four C++ use cases navigable by button and arrow key.
 function initCppSlider() {
   const slider = document.querySelector("#cpp-slider");
   if (!slider) return;
