@@ -1,7 +1,5 @@
-/* Author: M4 | Purpose: validate the Java starter form and count message characters | Dependencies: none */
 "use strict";
 
-// Extra feature: count message characters and signal the two limit thresholds.
 function initCharacterCounter() {
   const messageField = document.querySelector("#message");
   if (!messageField) return;
