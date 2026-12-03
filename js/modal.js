@@ -1,7 +1,5 @@
-/* Author: M5 | Purpose: open, close, and keyboard-manage the Java OOP concept dialog | Dependencies: css/modal.css */
 "use strict";
 
-// Extra feature: show OOP details in a keyboard-managed modal dialog.
 function initOopModal() {
   const modal = document.querySelector("#oop-modal");
   if (!modal) return;
