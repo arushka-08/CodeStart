@@ -18,14 +18,6 @@ Open this folder in VS Code and use Live Server, or run `python -m http.server 8
 
 The eight Python lessons load from `data/items.json` with async/await, loading and error states (bonus option). Registration is a demonstration only: no data is transmitted or saved. No real account or SQL backend yet.
 
-## Before submission
-
-- Confirm lecturer approval for separating Python from Home and removing Ruby (the brief says retain existing pages), and for a five-member team.
-- Apply any Midterm 1 feedback not supplied here.
-- Replace placeholder names. Each member should review, adapt, test and commit their own code in the existing GitHub repository (at least three JavaScript commits each). Do not claim commits that have not been made.
-- Test all pages at 375px and 1280px, and update the existing GitHub Pages deployment.
-- Each member must be able to explain both features line by line.
-
 ## Future final project
 
 Server-side registration and authentication, SQL tables for users, courses, lessons and progress. Use password hashing and server-side validation; never store actual passwords in localStorage. A backend must run separately from GitHub Pages.
